@@ -367,6 +367,11 @@
         "name": "Claude",
         "desc": "claudeCraft",
         "link": "https://claudecraft.com/"
+      },
+      {
+        "name": "lafdahub",
+        "desc": "game",
+        "link": "https://lafdahub.online/"
       }
     ]
   },
@@ -402,4 +407,4 @@
       }
     ]
   }
-]
+]{}
